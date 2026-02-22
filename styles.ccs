@@ -1,0 +1,31 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    front-family: Arial, sans-serif;
+    background-color: #D4F5FF;
+    color: #FF4D90
+    lune-height: 1.6;
+}
+
+header {
+    background-color: C3FAC6;
+    padding: 20 px 40 px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+header h1 {
+    front-size:20 px;
+    color: E9FF00
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
